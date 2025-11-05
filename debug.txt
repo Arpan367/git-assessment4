@@ -1,1 +1,2 @@
 temporary debug logs
+Logging feature added
