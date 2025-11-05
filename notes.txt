@@ -1,2 +1,3 @@
 Search feature added to notes app
 Fixed issue in search result display
+This is an update from feature-updates branch
